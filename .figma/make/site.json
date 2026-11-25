@@ -1,0 +1,10 @@
+{
+  "description": "This web application provides a user-friendly platform for medical consultations, featuring services, early detection education, and interactive FAQs to enhance patient engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
